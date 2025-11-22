@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Notes – LifeOS</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="feedback">
+
+  <div class="app-shell">
+
+    <nav>
+      <div class="nav-inner">
+        <div class="logo"><div class="logo-pill">LO</div><span>LifeOS</span></div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="habits.html">Habits</a>
+          <a href="notes.html" class="active">Notes</a>
+          <a href="goals.html">Goals</a>
+          <a href="finance.html">Finance</a>
+          <a href="health.html">Health</a>
+          <a href="about.html">About</a>
+          <a href="team.html">Team</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <div class="form-card">
+        <h1>Notes</h1>
+        <p class="muted">Save your personal notes (stored in MongoDB).</p>
+
+        <form id="feedback-form">
+          <label>Title</label>
+          <input type="text" name="name" required />
+
+          <label>Category</label>
+          <input type="text" name="email" required />
+
+          <label>Note</label>
+          <textarea name="message" required></textarea>
+
+          <button class="btn" style="width:100%;">Save Note</button>
+        </form>
+
+        <p id="feedback-status" style="margin-top:1rem;"></p>
+      </div>
+    </main>
+
+    <footer style="background:#091429; color:white; padding:15px; text-align:center; margin-top:40px;">
+      LifeOS • 2025 • Developed by Monika, Meda Sahasra Siri & Manasvi B
+    </footer>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
